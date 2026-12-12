@@ -1,0 +1,13 @@
+auditbeat.modules:
+  - module: file_integrity
+    paths:
+      - /opt/soc-test
+    recursive: true
+    scan_at_start: true
+
+output.logstash:
+  hosts: ["192.168.56.101:5044"]
+  ssl.enabled: true
+  ssl.certificate_authorities: ["/etc/auditbeat/beats.crt"]
+
+logging.level: warning
