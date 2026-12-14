@@ -7,7 +7,7 @@ A Security Operations Center (SOC) lab for centralized Windows and Linux log col
 - Centralize logs from Windows and Linux systems.
 - Monitor authentication activity and file integrity changes.
 - Detect suspicious events using custom SIEM detection rules.
-- Correlate multiple failed Windows logons followed by a successful logon.
+- Correlate multiple failed Windows logins followed by a successful login.
 - Present security monitoring metrics and alerts through a Kibana dashboard.
 
 ## Technology stack
